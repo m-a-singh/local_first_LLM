@@ -1,0 +1,21 @@
+# Pinned, reproducible dependencies
+# Note: if you want exact pins verified against your environment,
+# run: pip freeze > requirements.txt (inside a clean venv) and re-check.
+
+litellm==1.83.0
+requests==2.32.3
+pydantic==2.11.5
+pytest==8.3.5
+
+# Optional / only needed if you use these elsewhere in the repo:
+# playwright==1.58.0
+# ollama==0.6.1
+# openai==1.65.0
+# langchain==0.3.26
+# langchain-community==0.3.26
+# langchain-core==0.3.63
+# langchain-ollama==0.3.3
+# langchain_ollama==0.3.3
+# mcp[cli]==1.2.0
+# tree-sitter==0.23.2
+# tree-sitter-java==0.23.5
