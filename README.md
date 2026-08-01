@@ -114,6 +114,10 @@ python3 promptsmith.py \
   - Don’t pass confidential/proprietary files unless your model endpoint and environment are trusted.
 - `llm_client.py` disables LiteLLM telemetry by default (`litellm.telemetry = False`) and drops unknown params.
 
+## Demo
+
+![Demo](docs/demo.gif)
+
 ## License
 
 MIT (see `LICENSE`).

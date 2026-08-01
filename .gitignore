@@ -35,3 +35,5 @@ htmlcov/
 aggregated_alerts.json
 .pytest_cache/
 tests/__pycache__/
+demo.sh
+docs/demo.cast
