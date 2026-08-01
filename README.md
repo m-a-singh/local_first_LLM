@@ -1,6 +1,6 @@
 # Local-first LLM CLI Tools (Reliability + Guardrails)
 
-[![CI](https://github.com/akhilsinghcodes/local_first_LLM/actions/workflows/ci.yml/badge.svg)](https://github.com/akhilsinghcodes/local_first_LLM/actions/workflows/ci.yml)
+[![CI](https://github.com/akhilsinghcodes/local_first_LLM/actions/workflows/ci.yml/badge.svg)](https://github.com/akhilsinghcodes/local_first_LLM/actions/workflows)
 
 A small set of **local-first** Python CLIs that demonstrate **production-grade patterns for using LLMs in developer tools**:
 
